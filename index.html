@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пятнашки</title>
+    <link rel="icon" href="обложка.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Пятнашки</h1>
+        <p class="subtitle">Перемещайте плитки, чтобы расположить числа по порядку</p>
+        
+        <div class="game-info">
+            <div class="info-item">
+                <span class="info-label">Ходы</span>
+                <span class="info-value" id="move-count">0</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Время</span>
+                <span class="info-value" id="timer">00:00</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Сложность</span>
+                <span class="info-value" id="difficulty">3x3</span>
+            </div>
+        </div>
+        
+        <div class="difficulty-selector">
+            <button class="difficulty-btn active" data-size="3">3x3</button>
+            <button class="difficulty-btn" data-size="4">4x4</button>
+            <button class="difficulty-btn" data-size="5">5x5</button>
+        </div>
+        
+        <div class="puzzle-container">
+            <div class="puzzle-board" id="puzzle-board"></div>
+        </div>
+        
+        <div class="controls">
+            <button id="shuffle-btn" class="icon">Перемешать</button>
+            <button id="reset-btn" class="reset-icon secondary">Сбросить</button>
+        </div>
+        
+        <div class="message" id="message"></div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
